@@ -1,0 +1,21 @@
+{
+  "model_name": "LogisticRegression (calibrated=sigmoid)",
+  "version": "1.0.0",
+  "purpose": "Estimate 12-month Probability of Default (PD) and Expected Loss (EL = PD x LGD x EAD) for retail & SME credit applications.",
+  "intended_use": "Portfolio research, educational demonstration, and human-in-the-loop credit underwriting triage.",
+  "data_note": "Trained on 20,000 deterministic synthetic loan applications (seed=42). Not validated for live lending decisions without real bureau data & fair-lending audits.",
+  "thresholds": {
+    "LOW_RISK_APPROVE": "PD < 0.28",
+    "MEDIUM_RISK_REVIEW": "0.28 <= PD < 0.42",
+    "HIGH_RISK_DECLINE": "PD >= 0.42"
+  },
+  "holdout_metrics": {
+    "roc_auc": 0.8436,
+    "pr_auc": 0.5381,
+    "brier_score": 0.0977,
+    "log_loss": 0.3175,
+    "ece": 0.0168
+  },
+  "profit_lift_vs_naive_050_usd": 68818.8,
+  "bundle_size_kb": 3.5
+}

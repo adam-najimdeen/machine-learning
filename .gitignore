@@ -1,0 +1,14 @@
+# Regenerable dataset (run `python -m src.data` to rebuild)
+data/*.csv
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db

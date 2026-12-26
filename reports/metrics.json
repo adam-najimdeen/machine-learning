@@ -1,0 +1,427 @@
+{
+  "generated_at_utc": "2026-12-26T20:25:05.776771+00:00",
+  "dataset": {
+    "total_rows": 20000,
+    "train_rows": 14000,
+    "val_rows": 3000,
+    "test_rows": 3000,
+    "overall_default_rate_pct": 15.41,
+    "n_raw_features": 15
+  },
+  "cv_5fold_comparison": {
+    "LogisticRegression": {
+      "roc_auc_mean": 0.8266,
+      "roc_auc_std": 0.0126,
+      "pr_auc_mean": 0.5274,
+      "pr_auc_std": 0.0191,
+      "brier_mean": 0.0989,
+      "brier_std": 0.0022,
+      "log_loss_mean": 0.327
+    },
+    "RandomForest": {
+      "roc_auc_mean": 0.8164,
+      "roc_auc_std": 0.0159,
+      "pr_auc_mean": 0.5129,
+      "pr_auc_std": 0.0261,
+      "brier_mean": 0.1025,
+      "brier_std": 0.0023,
+      "log_loss_mean": 0.338
+    },
+    "HistGradientBoosting": {
+      "roc_auc_mean": 0.8152,
+      "roc_auc_std": 0.0148,
+      "pr_auc_mean": 0.5174,
+      "pr_auc_std": 0.0246,
+      "brier_mean": 0.1007,
+      "brier_std": 0.0026,
+      "log_loss_mean": 0.3337
+    }
+  },
+  "champion_model": "LogisticRegression",
+  "calibration_method": "sigmoid",
+  "validation_calibration": {
+    "none": {
+      "roc_auc": 0.8655,
+      "pr_auc": 0.5882,
+      "brier_score": 0.0911,
+      "log_loss": 0.2999,
+      "ece": 0.0192
+    },
+    "sigmoid": {
+      "roc_auc": 0.8652,
+      "pr_auc": 0.5876,
+      "brier_score": 0.0909,
+      "log_loss": 0.2987,
+      "ece": 0.0116
+    },
+    "isotonic": {
+      "roc_auc": 0.8579,
+      "pr_auc": 0.5666,
+      "brier_score": 0.0914,
+      "log_loss": 0.3226,
+      "ece": 0.0132
+    }
+  },
+  "holdout_test_metrics": {
+    "LogisticRegression": {
+      "roc_auc": 0.8436,
+      "pr_auc": 0.5381,
+      "brier_score": 0.0973,
+      "log_loss": 0.317,
+      "ece": 0.0169
+    },
+    "RandomForest": {
+      "roc_auc": 0.8347,
+      "pr_auc": 0.5371,
+      "brier_score": 0.0995,
+      "log_loss": 0.3277,
+      "ece": 0.0308
+    },
+    "LogisticRegression_raw": {
+      "roc_auc": 0.8436,
+      "pr_auc": 0.5381,
+      "brier_score": 0.0973,
+      "log_loss": 0.317,
+      "ece": 0.0169
+    },
+    "LogisticRegression_calibrated": {
+      "roc_auc": 0.8436,
+      "pr_auc": 0.5381,
+      "brier_score": 0.0977,
+      "log_loss": 0.3175,
+      "ece": 0.0168
+    }
+  },
+  "thresholds": {
+    "approve_below_pd": 0.28,
+    "review_below_pd": 0.42,
+    "classification_at_approve_cutoff": {
+      "precision_at_cutoff": 0.4709,
+      "recall_at_cutoff": 0.5433,
+      "f1_at_cutoff": 0.5045
+    }
+  },
+  "profit_comparison_holdout": {
+    "optimal_cutoff_profit_usd": 4372694.43,
+    "naive_050_profit_usd": 4303875.63,
+    "approve_all_profit_usd": 2835274.52,
+    "lift_vs_naive_050_usd": 68818.8,
+    "lift_vs_approve_all_usd": 1537419.91,
+    "approval_rate_at_optimal_pct": 82.23
+  },
+  "profit_curve_holdout": [
+    {
+      "threshold": 0.05,
+      "net_profit_usd": 2646524.19
+    },
+    {
+      "threshold": 0.06,
+      "net_profit_usd": 2922042.21
+    },
+    {
+      "threshold": 0.07,
+      "net_profit_usd": 3193483.23
+    },
+    {
+      "threshold": 0.08,
+      "net_profit_usd": 3399410.13
+    },
+    {
+      "threshold": 0.09,
+      "net_profit_usd": 3475827.28
+    },
+    {
+      "threshold": 0.1,
+      "net_profit_usd": 3651090.42
+    },
+    {
+      "threshold": 0.11,
+      "net_profit_usd": 3813805.46
+    },
+    {
+      "threshold": 0.12,
+      "net_profit_usd": 3866034.43
+    },
+    {
+      "threshold": 0.13,
+      "net_profit_usd": 4004258.99
+    },
+    {
+      "threshold": 0.14,
+      "net_profit_usd": 4097559.14
+    },
+    {
+      "threshold": 0.15,
+      "net_profit_usd": 4150262.35
+    },
+    {
+      "threshold": 0.16,
+      "net_profit_usd": 4231679.15
+    },
+    {
+      "threshold": 0.17,
+      "net_profit_usd": 4271147.36
+    },
+    {
+      "threshold": 0.18,
+      "net_profit_usd": 4277891.42
+    },
+    {
+      "threshold": 0.19,
+      "net_profit_usd": 4265792.29
+    },
+    {
+      "threshold": 0.2,
+      "net_profit_usd": 4294356.26
+    },
+    {
+      "threshold": 0.21,
+      "net_profit_usd": 4331409.55
+    },
+    {
+      "threshold": 0.22,
+      "net_profit_usd": 4299137.58
+    },
+    {
+      "threshold": 0.23,
+      "net_profit_usd": 4334913.21
+    },
+    {
+      "threshold": 0.24,
+      "net_profit_usd": 4329977.61
+    },
+    {
+      "threshold": 0.25,
+      "net_profit_usd": 4317893.94
+    },
+    {
+      "threshold": 0.26,
+      "net_profit_usd": 4343426.78
+    },
+    {
+      "threshold": 0.27,
+      "net_profit_usd": 4361639.19
+    },
+    {
+      "threshold": 0.28,
+      "net_profit_usd": 4372694.43
+    },
+    {
+      "threshold": 0.29,
+      "net_profit_usd": 4336447.35
+    },
+    {
+      "threshold": 0.3,
+      "net_profit_usd": 4380888.09
+    },
+    {
+      "threshold": 0.31,
+      "net_profit_usd": 4406729.68
+    },
+    {
+      "threshold": 0.32,
+      "net_profit_usd": 4434456.99
+    },
+    {
+      "threshold": 0.33,
+      "net_profit_usd": 4385386.25
+    },
+    {
+      "threshold": 0.34,
+      "net_profit_usd": 4399672.0
+    },
+    {
+      "threshold": 0.35,
+      "net_profit_usd": 4399573.28
+    },
+    {
+      "threshold": 0.36,
+      "net_profit_usd": 4384080.48
+    },
+    {
+      "threshold": 0.37,
+      "net_profit_usd": 4431221.65
+    },
+    {
+      "threshold": 0.38,
+      "net_profit_usd": 4422336.27
+    },
+    {
+      "threshold": 0.39,
+      "net_profit_usd": 4412087.54
+    },
+    {
+      "threshold": 0.4,
+      "net_profit_usd": 4438343.81
+    },
+    {
+      "threshold": 0.41,
+      "net_profit_usd": 4424060.05
+    },
+    {
+      "threshold": 0.42,
+      "net_profit_usd": 4430378.39
+    },
+    {
+      "threshold": 0.43,
+      "net_profit_usd": 4446283.28
+    },
+    {
+      "threshold": 0.44,
+      "net_profit_usd": 4413313.52
+    },
+    {
+      "threshold": 0.45,
+      "net_profit_usd": 4428756.36
+    },
+    {
+      "threshold": 0.46,
+      "net_profit_usd": 4372456.85
+    },
+    {
+      "threshold": 0.47,
+      "net_profit_usd": 4355771.95
+    },
+    {
+      "threshold": 0.48,
+      "net_profit_usd": 4320606.0
+    },
+    {
+      "threshold": 0.49,
+      "net_profit_usd": 4288730.31
+    },
+    {
+      "threshold": 0.5,
+      "net_profit_usd": 4303875.63
+    },
+    {
+      "threshold": 0.51,
+      "net_profit_usd": 4193207.76
+    },
+    {
+      "threshold": 0.52,
+      "net_profit_usd": 4128649.47
+    },
+    {
+      "threshold": 0.53,
+      "net_profit_usd": 4124404.45
+    },
+    {
+      "threshold": 0.54,
+      "net_profit_usd": 4114974.68
+    },
+    {
+      "threshold": 0.55,
+      "net_profit_usd": 4102221.59
+    }
+  ],
+  "risk_tiers_holdout": [
+    {
+      "tier": "LOW_RISK_APPROVE",
+      "count": 2467,
+      "share_pct": 82.23,
+      "avg_predicted_pd_pct": 7.48,
+      "observed_default_rate_pct": 8.55,
+      "total_ead_usd": 30081623.65,
+      "expected_loss_usd": 1346784.77,
+      "actual_loss_usd": 1618382.6
+    },
+    {
+      "tier": "MEDIUM_RISK_REVIEW",
+      "count": 213,
+      "share_pct": 7.1,
+      "avg_predicted_pd_pct": 34.37,
+      "observed_default_rate_pct": 30.05,
+      "total_ead_usd": 3030506.03,
+      "expected_loss_usd": 652511.93,
+      "actual_loss_usd": 478841.97
+    },
+    {
+      "tier": "HIGH_RISK_DECLINE",
+      "count": 320,
+      "share_pct": 10.67,
+      "avg_predicted_pd_pct": 62.77,
+      "observed_default_rate_pct": 58.44,
+      "total_ead_usd": 4866677.12,
+      "expected_loss_usd": 2114495.63,
+      "actual_loss_usd": 2023223.19
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "collateral_type",
+      "importance_mean": 0.08348,
+      "importance_std": 0.00382
+    },
+    {
+      "feature": "delinquencies_2yr",
+      "importance_mean": 0.06275,
+      "importance_std": 0.00282
+    },
+    {
+      "feature": "debt_to_income_ratio",
+      "importance_mean": 0.0609,
+      "importance_std": 0.00461
+    },
+    {
+      "feature": "loan_amount_usd",
+      "importance_mean": 0.0507,
+      "importance_std": 0.00396
+    },
+    {
+      "feature": "credit_utilization_pct",
+      "importance_mean": 0.03938,
+      "importance_std": 0.00125
+    },
+    {
+      "feature": "annual_income_usd",
+      "importance_mean": 0.02753,
+      "importance_std": 0.00276
+    },
+    {
+      "feature": "credit_history_years",
+      "importance_mean": 0.02146,
+      "importance_std": 0.00258
+    },
+    {
+      "feature": "loan_term_months",
+      "importance_mean": 0.01381,
+      "importance_std": 0.00167
+    },
+    {
+      "feature": "inquiries_6mo",
+      "importance_mean": 0.0078,
+      "importance_std": 0.0025
+    },
+    {
+      "feature": "loan_purpose",
+      "importance_mean": 0.00709,
+      "importance_std": 0.00154
+    },
+    {
+      "feature": "employment_years",
+      "importance_mean": 0.00183,
+      "importance_std": 0.00108
+    },
+    {
+      "feature": "interest_rate_pct",
+      "importance_mean": 0.00075,
+      "importance_std": 0.00075
+    },
+    {
+      "feature": "num_open_accounts",
+      "importance_mean": 0.00015,
+      "importance_std": 0.00018
+    },
+    {
+      "feature": "applicant_age",
+      "importance_mean": -5e-05,
+      "importance_std": 0.00041
+    },
+    {
+      "feature": "region",
+      "importance_mean": -0.00055,
+      "importance_std": 0.00031
+    }
+  ]
+}
